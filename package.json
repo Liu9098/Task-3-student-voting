@@ -1,12 +1,13 @@
 {
-  "name": "task3-roleplay-evaluation",
+  "name": "task3-roleplay-student-voting",
   "version": "1.0.0",
-  "description": "Task3 Role-Play Evaluation Form - Classroom Student Feedback System",
+  "description": "Task 3 体检报告转述·角色扮演评价表 — 学生端填表 + 教师统计大屏（课堂即时反馈）",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
-  "dependencies": {
-    "express": "^4.22.2"
-  }
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
 }
